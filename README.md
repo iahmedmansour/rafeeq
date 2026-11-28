@@ -16,6 +16,8 @@
 
 ## 🔥 Launch offer · عرض الإطلاق
 
+🎁 **Try it free for 7 days.** · جرّبه مجانًا ٧ أيام.
+
 **500 EGP or $10 — one-time purchase, lifetime license.**
 **For the first 50 buyers only.** The price goes up after that.
 
@@ -65,38 +67,46 @@ To buy: send a message on [WhatsApp](https://wa.me/message/3ZTKY2O7EC27B1). You 
 
 ## Download · التحميل
 
+🎁 **Free for 7 days.** Every feature works during the trial. After 7 days Rafeeq locks until you activate it.
+🎁 **مجاني لمدة ٧ أيام.** كل المزايا شغالة في فترة التجربة، وبعد ٧ أيام البرنامج بيقفل لحد ما تفعّله.
+
 Go to **[Releases](https://github.com/iahmedmansour/rafeeq/releases/latest)** and pick the file for your Mac:
 
-| Your Mac | File |
-|---|---|
-| Apple Silicon (M1, M2, M3, M4 and later) | `Rafeeq-0.2.0-Apple-Silicon.dmg` |
-| Intel | `Rafeeq-0.2.0-Intel.dmg` |
+| Your Mac · جهازك | Recommended · المُوصى به | Also available |
+|---|---|---|
+| Apple Silicon (M1, M2, M3, M4…) | `Rafeeq-0.2.1-Apple-Silicon-Installer.pkg` | `Rafeeq-0.2.1-Apple-Silicon.dmg` |
+| Intel | `Rafeeq-0.2.1-Intel-Installer.pkg` | `Rafeeq-0.2.1-Intel.dmg` |
 
-Not sure? Apple menu  → **About This Mac** → look at **Chip** (Apple M…) or **Processor** (Intel).
+Not sure? Apple menu  → **About This Mac** → **Chip** (Apple M…) or **Processor** (Intel).
+مش متأكد؟ قائمة التفاحة  ← **About This Mac** ← لو مكتوب **Chip: Apple M…** يبقى Apple Silicon، ولو **Processor: Intel** يبقى Intel.
 
 **Requires macOS 14 Sonoma or later.**
 
-### Install · التثبيت
+### Install with the installer (recommended) · التثبيت بالـ Installer (الأسهل)
 
-Rafeeq is not from the App Store, so macOS asks you to confirm it **once**. This is normal.
+Rafeeq is not from the App Store, so macOS asks you to confirm **once**. This is normal.
 
-1. Open the DMG and drag **Rafeeq** into **Applications**.
-2. Open Rafeeq. macOS shows **"Rafeeq" Not Opened** with two buttons: **Done** and **Move to Trash**.
-   👉 Press **Done**. Do **not** press Move to Trash. This message is expected and is part of the steps.
-3. Open **System Settings → Privacy & Security**, scroll down to **Security**, and next to *"Rafeeq" was blocked…* press **Open Anyway**. Enter your Mac password, then press **Open**.
-4. That's it. From now on Rafeeq opens normally.
+1. Double-click the `.pkg` file.
+2. If macOS shows **"Rafeeq…pkg" Not Opened** with **Done** and **Move to Trash**: press **Done** (not Move to Trash, this message is expected).
+3. Open **System Settings → Privacy & Security**, scroll down to **Security**, press **Open Anyway** next to the installer's name, enter your Mac password, then **Open**.
+4. Follow the installer (Continue → Install). Rafeeq is now in **Applications** and opens normally, no extra steps.
 5. Copy your **Activation ID** from the app, send it on WhatsApp, and paste the key you receive.
 
 **بالعربي:**
 
-رفيق مش من الـ App Store، فالماك هيطلب منك تأكيد **مرة واحدة بس**، وده طبيعي.
-
-1. افتح ملف الـ DMG واسحب **Rafeeq** لفولدر **Applications**.
-2. افتح رفيق. هتظهر رسالة **"Rafeeq" Not Opened** وفيها زرارين: **Done** و **Move to Trash**.
-   👉 اضغط **Done**، ومتضغطش Move to Trash. الرسالة دي متوقعة وهي جزء من الخطوات، مش مشكلة.
-3. افتح **System Settings ← Privacy & Security**، انزل لتحت عند **Security**، وجنب جملة *"Rafeeq" was blocked…* اضغط **Open Anyway**. اكتب باسورد الماك، وبعدين اضغط **Open**.
-4. خلاص كده. من المرة الجاية رفيق هيفتح عادي.
+1. دوس دبل كليك على ملف الـ `.pkg`.
+2. لو ظهرت رسالة **Not Opened** فيها **Done** و **Move to Trash**: اضغط **Done** (مش Move to Trash، الرسالة دي طبيعية وجزء من الخطوات).
+3. افتح **System Settings ← Privacy & Security**، انزل لتحت عند **Security**، واضغط **Open Anyway** جنب اسم ملف التثبيت، اكتب باسورد الماك، وبعدين **Open**.
+4. كمّل خطوات التثبيت (Continue ← Install). رفيق هيتحط في **Applications** ويفتح عادي من غير أي خطوات زيادة.
 5. انسخ **ID التفعيل** من البرنامج، ابعته واتساب، والزق المفتاح اللي هيوصلك.
+
+### Install with the DMG · التثبيت بالـ DMG
+
+1. Open the DMG and drag **Rafeeq** into **Applications**, then open it.
+2. If you see **Not Opened**: press **Done** → **System Settings → Privacy & Security → Open Anyway** → password → **Open**.
+3. If macOS says Rafeeq **"is damaged"** (it can happen on some Intel Macs), use the installer (.pkg) above instead. It avoids this message.
+
+افتح الـ DMG واسحب رفيق لـ Applications وافتحه. لو ظهرت **Not Opened** اضغط **Done** ← Privacy & Security ← **Open Anyway**. ولو ظهرت رسالة إن البرنامج **damaged** (بتحصل في بعض أجهزة Intel)، استخدم ملف الـ Installer (.pkg) بدلها، هو بيتجنب الرسالة دي.
 
 ---
 
