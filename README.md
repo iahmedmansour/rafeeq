@@ -74,8 +74,8 @@ Go to **[Releases](https://github.com/iahmedmansour/rafeeq/releases/latest)** an
 
 | Your Mac · جهازك | Recommended · المُوصى به | Also available |
 |---|---|---|
-| Apple Silicon (M1, M2, M3, M4…) | `Rafeeq-0.2.1-Apple-Silicon-Installer.pkg` | `Rafeeq-0.2.1-Apple-Silicon.dmg` |
-| Intel | `Rafeeq-0.2.1-Intel-Installer.pkg` | `Rafeeq-0.2.1-Intel.dmg` |
+| Apple Silicon (M1, M2, M3, M4…) | `Rafeeq-0.2.2-Apple-Silicon-Installer.pkg` | `Rafeeq-0.2.2-Apple-Silicon.dmg` |
+| Intel | `Rafeeq-0.2.2-Intel-Installer.pkg` | `Rafeeq-0.2.2-Intel.dmg` |
 
 Not sure? Apple menu  → **About This Mac** → **Chip** (Apple M…) or **Processor** (Intel).
 مش متأكد؟ قائمة التفاحة  ← **About This Mac** ← لو مكتوب **Chip: Apple M…** يبقى Apple Silicon، ولو **Processor: Intel** يبقى Intel.
